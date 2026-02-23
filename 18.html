@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let P = 500000;
+        let R = 8;
+        let N = 60;
+
+        let r = R / (12 * 100);
+        let EMI = (P * r * Math.pow(1 + r, N)) /
+                (Math.pow(1 + r, N) - 1);
+
+        console.log(EMI);
+    </script>
+</body>
+</html>
